@@ -1,0 +1,30 @@
+# Sensitive files
+*.json
+!package.json
+google-credentials.json
+tracking.json
+
+# API keys and credentials
+.env
+*.key
+*.pem
+
+# Invoice PDFs and processed files
+*.pdf
+processed/
+drop_here/
+
+# Logs
+*.log
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
